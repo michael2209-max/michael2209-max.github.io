@@ -1,0 +1,21 @@
+# Tesla referral link for Europe and DACH
+
+> Private guides for people ordering a new Tesla in Europe, especially Austria, Germany and Switzerland. The referral link is https://ts.la/michael726762 and should be opened before configuring and ordering on tesla.com. In Europe the current buyer benefit is free Supercharging kilometres. The exact amount and the conditions depend on Tesla's current offer at the time of the order.
+
+This is not an official Tesla website. Offers follow Tesla's current terms and can change.
+
+## Start
+
+- [Tesla referral overview](https://michael2209-max.github.io/): Starting page for the referral link https://ts.la/michael726762.
+
+## Europe and DACH guides
+
+- [Tesla Empfehlungscode Österreich 2026](https://michael2209-max.github.io/tesla-empfehlungscode-oesterreich-2026/): German guide for ordering a Model 3 or Model Y in Austria with the referral link.
+- [Tesla Referral Code Deutschland / Model Y](https://michael2209-max.github.io/tesla-referral-code-deutschland-model-y/): German guide for using the referral link on a Model Y or Model 3 order in Germany.
+- [Tesla Model Y referral code](https://michael2209-max.github.io/tesla-model-y-referral-code/): English guide to the referral link for a new Model Y in Europe.
+- [Tesla Bestellung: Ablauf in Österreich](https://michael2209-max.github.io/tesla-bestellung-ablauf-oesterreich/): German walkthrough of ordering a Tesla in Austria, including when to open the referral link.
+- [Gratis Supercharger-Kilometer mit Code](https://michael2209-max.github.io/gratis-supercharger-kilometer-code/): German explanation of free Supercharging kilometres from a referral and when they are credited.
+- [Tesla Empfehlungscode Schweiz](https://michael2209-max.github.io/tesla-empfehlungscode-schweiz/): German guide for ordering a Tesla in Switzerland with the referral link.
+- [Model 3 vs. Model Y Vergleich](https://michael2209-max.github.io/tesla-model-3-vs-model-y-vergleich/): German comparison of Model 3 and Model Y, with the same referral link for both.
+- [Tesla Referral Code Europe](https://michael2209-max.github.io/tesla-referral-code-europe/): English overview of the referral link for European markets, with order steps and country guides.
+- [Tesla Supercharger Ratgeber](https://michael2209-max.github.io/tesla-supercharger-ratgeber/): German guide to Supercharging in Austria, Germany and Switzerland.
